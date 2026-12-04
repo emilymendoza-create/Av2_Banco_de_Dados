@@ -385,8 +385,10 @@ SELECT * FROM reporte_falha_traducao;
 SELECT
     nome,
     email,
-    faixa_etaria
-FROM usuarios
+    faixa_etaria,
+    tipo_perfil
+FROM usuario
+
 WHERE tipo_perfil = 'ESTUDANTE'
   AND faixa_etaria = 'ADOLESCENTE'
 ORDER BY nome ASC;
