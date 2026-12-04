@@ -380,7 +380,7 @@ SELECT * FROM recomendacao_vocabulario;
 SELECT * FROM reporte_falha_traducao;
 
 
---1
+--QUESTÃO 1
 
 SELECT
     nome,
@@ -394,6 +394,14 @@ WHERE tipo_perfil = 'ESTUDANTE'
 ORDER BY nome ASC;
 
 
+--QUESTÃO 2
+
+SELECT
+    nome_instituicao,
+    email_contato
+FROM escola
+ORDER BY nome_instituicao ASC
+LIMIT 4;
 
 
 
